@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import "@/styles/globals.css";
 import { Providers } from "@/lib/providers";
 import MaintenancePage from "@/components/MaintenancePage";
+import { SITE_DISABLED } from "@/config/site";
 
 const inter = Inter({
     subsets: ["latin"],
@@ -43,16 +44,7 @@ export const metadata: Metadata = {
     },
 };
 
-// ─── Maintenance mode gate ────────────────────────────────────────────────────
-// When NEXT_PUBLIC_SITE_DISABLED=true in .env.local the entire site is replaced
-// by a plain "site disabled" screen.  No visitor can reach any other page.
-//
-// To re-enable the site:
-//   1. Open .env.local
-//   2. Change  NEXT_PUBLIC_SITE_DISABLED=true  →  NEXT_PUBLIC_SITE_DISABLED=false
-//   3. Restart the dev server  (or redeploy in production).
-// ─────────────────────────────────────────────────────────────────────────────
-const SITE_DISABLED = process.env.NEXT_PUBLIC_SITE_DISABLED === "true";
+// SITE_DISABLED is imported from src/config/site.ts — change it there and push to GitHub.
 
 export default function RootLayout({
     children,
