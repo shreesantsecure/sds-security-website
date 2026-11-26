@@ -18,7 +18,8 @@ import {
     Shield,
     Award,
     Sparkles,
-    ChevronRight
+    ChevronRight,
+    PenLine
 } from "lucide-react";
 
 interface JobPosition {
@@ -608,6 +609,19 @@ export default function CareersPage() {
                             )}
                         </div>
                     </div>
+                </div>
+            )}
+
+            {/* ── MOBILE FLOATING APPLY BUTTON ── */}
+            {!isModalOpen && (
+                <div className="fixed bottom-6 left-1/2 -translate-x-1/2 z-40 sm:hidden">
+                    <button
+                        onClick={() => openApplicationForm()}
+                        className="flex items-center gap-2.5 px-6 py-3.5 bg-[#0B65C6] hover:bg-blue-700 active:scale-95 text-white text-sm font-semibold rounded-full shadow-xl shadow-blue-600/40 transition-all duration-200"
+                    >
+                        <PenLine className="w-4 h-4" />
+                        <span>Apply for Job</span>
+                    </button>
                 </div>
             )}
 
