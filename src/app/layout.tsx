@@ -4,6 +4,7 @@ import "@/styles/globals.css";
 import { Providers } from "@/lib/providers";
 import MaintenancePage from "@/components/MaintenancePage";
 import { SITE_DISABLED } from "@/config/site";
+import { FloatingCareerButton } from "@/components/FloatingCareerButton";
 
 const inter = Inter({
     subsets: ["latin"],
@@ -62,6 +63,7 @@ export default function RootLayout({
                 <Providers>
                     {children}
                 </Providers>
+                <FloatingCareerButton />
             </body>
         </html>
     );
