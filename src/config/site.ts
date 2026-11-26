@@ -13,4 +13,4 @@
  * No environment variables or Vercel dashboard changes are needed.
  * ────────────────────────────────────────────────────────────────────────────
  */
-export const SITE_DISABLED = true;
+export const SITE_DISABLED = false;

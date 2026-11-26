@@ -161,7 +161,7 @@ export async function POST(request: Request) {
 
     const { data, error } = await resend.emails.send({
       from: "Website <forms@securedesign.in>",
-      to: "hrmanager@sreesecure.com",
+      to: "Hr@sreesecure.com",
       replyTo: email.trim(),
       subject: `Job Application: ${position.trim()} - ${fullName.trim()}`,
       html: htmlContent,
